@@ -1,0 +1,7 @@
+node_modules/
+output/
+*.log
+test-output/
+*.png
+*.jpg
+.DS_Store
